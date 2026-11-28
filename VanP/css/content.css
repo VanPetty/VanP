@@ -1,0 +1,10 @@
+/* Bio Information, reuse if needed */
+.bio-section{
+  background-color: skyblue; 
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--column-gap);
+  align-items: var(--vertical-align);
+  min-height: 50vh;
+  padding: 2rem;
+}
