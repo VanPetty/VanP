@@ -61,16 +61,7 @@ body{
 }
 
 /* Top (more prof half) */
-/* Bio Information, reuse if needed */
-.bio-section{
-  background-color: skyblue; 
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: var(--column-gap);
-  align-items: var(--vertical-align);
-  min-height: 50vh;
-  padding: 2rem;
-}
+
 /*Text classes, can be used in  any section*/
 .hero-text01{
   flex:1;
