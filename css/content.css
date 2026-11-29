@@ -26,7 +26,7 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 58%;
+  width: max-content;
   height: 230px;
   margin: 0;
   background: white;
@@ -42,17 +42,21 @@
   background: #f1efe8;
 }
 .slide-photo img{
-  width: 100%;
-  height: 100%;
+  width: auto;
+  height: auto;
   object-fit: contain;
   display: block;
+  max-width: 250px;
+  max-height: 180px;
 }
 .slide-cap{
+  width: 0;
+  min-width: 100%;
   height: 48px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS";
   font-size: 14px;
   color: #444441;
   text-align: center;
