@@ -1,7 +1,7 @@
 //General Javascript stuff
 //Photo stuff carasell, made adapatable for future use
 document.querySelectorAll("[data-carousel]").forEach(carousel => {
-    const photos = carousel.dataset.photos.split("|").map(p => p.trim());
+    const photos = carousel.dataset.photos.split(",").map(p => p.trim());
     const descriptions = carousel.dataset.captions.split("|").map(p => p.trim());
     const slides = carousel.querySelectorAll(".slide");
     let current = 0;
