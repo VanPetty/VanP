@@ -1,6 +1,10 @@
 /* Bio Information, reuse if needed */
 .bio-section{
   background-color: skyblue;
+  background-image: url("../images/terrain.png");
+  background-blend-mode: screen;
+  background-size: 256px 256px;
+
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: var(--column-gap);
@@ -11,10 +15,12 @@
 
 /* Photo carousel, polaroid style */
 .bio-photos{
+  flex: 1;
   display: flex;
+  min-width: 0;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
+  gap: 1rem;
 }
 .bio-stage{
   position: relative;
@@ -24,10 +30,7 @@
 .slide{
   box-sizing: border-box;
   position: absolute;
-  top: 50%;
-  left: 50%;
   width: max-content;
-  height: 230px;
   margin: 0;
   background: white;
   padding: 10px 10px 0;
@@ -84,3 +87,18 @@
   padding: 0 4px;
   line-height: 1;
 }
+.bio-arrow img{
+  display: block;
+  width: 45px;
+  height: auto;
+}
+.bio-arrow[data-prev] img{
+  transform: scalex(-1);
+}
+/*Link Tree */
+.link-tree-body{
+  display: grid;
+  
+}
+
+/* Buttons */
