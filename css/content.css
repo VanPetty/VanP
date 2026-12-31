@@ -1,6 +1,6 @@
 /* Bio Information, reuse if needed */
 .bio-section{
-  background-color: skyblue;
+  background-color: black;
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: var(--column-gap);
