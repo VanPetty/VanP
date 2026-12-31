@@ -16,7 +16,7 @@
     height: 80px;
 }
 .wave-fill{
-    fill: black;
+    fill: transparent;
 }
 .wave-line{
     fill: none;
